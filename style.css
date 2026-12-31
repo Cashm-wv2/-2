@@ -1,0 +1,167 @@
+body{
+    font-family: sans-serif;
+    font-size: 1em;
+    line-height: 1.5;
+    background-color: #b2b7d9;
+    color: #5150a3;
+    margin-left: auto;
+    margin-right: auto;
+    max-width: 330px;
+}
+
+#hashtag a{
+    text-decoration: none;
+    border: 1.5px solid #5150a3;
+    border-radius: 16px;
+    padding: 4px 8px 4px 8px;
+
+    background-color: transparent;
+    transition: background-color 0.3s ease;
+    color: transparent;
+    color: #d68a8a;
+
+    margin-bottom: 5px;
+}
+
+#hashtag a:hover{
+    background-color:#d68a8a;
+    color: #fff;
+    border-color: #b2b7d9;
+}
+
+#header_content{
+    position: relative;
+}
+
+#backBtn{
+    position: absolute;
+    right: 15px;
+    top: -2px;
+}
+
+#header_content img{
+    width: 60px;
+    height: 60px;
+}
+
+nav,section{
+    background-color: #fff;
+    border-radius: 10px;
+    padding: 4px 10px 4px 10px;
+    margin-bottom: 10px;
+}
+
+nav a{
+    color: #5150a3;
+}
+
+nav li{
+    padding-bottom: 7px;
+}
+
+h2{
+    border-bottom: 1px solid #5150a3;
+}
+
+ul{
+    padding-left: 30px;
+}
+
+p{
+    margin-top: 0px;
+    margin-bottom: 0px;
+    
+}
+
+#auto_reply p{
+    padding-left: 10px;
+    padding-right: 10px;
+}
+
+#topBtn{
+    position: fixed;
+    right: -100px;
+    bottom: 30px;
+
+    transition: right 0.3s ease;
+    z-index: 999;
+}
+
+#topBtn.show{
+    right: 25px;
+}
+
+#topBtn img{
+    width: 75px;
+    height: 75px;
+    display: block;
+}
+
+#Note li{
+    list-style: none;
+}
+
+#Note p{
+    padding-right: 10px;
+}
+
+.right_box{
+    text-align: right;
+}
+
+.right_box img{
+    width: 60px;
+    height: auto;
+}
+
+button{
+    border: 1.5px solid #5150a3;
+    border-radius: 20px;
+    padding: 4.5px 8px 4.5px 8px;
+
+    background-color: transparent;
+    transition: background-color 0.3s ease;
+    color: transparent;
+    color: #d68a8a;
+    cursor: pointer;
+    margin-bottom: 5px;
+    font-size: 1.02em;
+}
+
+button:hover{
+    background-color:#d68a8a;
+    color: #fff;
+    border-color: #b2b7d9;
+}
+
+#bg{
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.4);
+    z-index: 9999;
+    display: none;
+}
+
+#box{
+    margin: 200px auto 0;
+    text-align: center;
+    padding: 20px 10px 60px 10px;
+
+    width: 300px;
+    height: 85px;
+    background-color: #fff;
+    border-radius: 15px;
+    box-shadow: 2px 2px rgba(0, 0, 0, 0.3);
+    display: none;
+}
+
+#padding_button{
+    padding-top: 15px;
+}
+
+footer{
+    padding-top: 30px;
+}
